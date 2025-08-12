@@ -1,0 +1,43 @@
+{
+  "name": "Nutrition Calculator",
+  "short_name": "Nutrition",
+  "description": "Track and calculate nutrition from your favorite foods",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#6200EA",
+  "theme_color": "#6200EA",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["health", "fitness", "food", "lifestyle"],
+  "lang": "en-US",
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "scope": "/",
+  "shortcuts": [
+    {
+      "name": "Fast Food",
+      "short_name": "Fast Food",
+      "description": "Browse fast food options",
+      "url": "/?category=fastfood"
+    },
+    {
+      "name": "Frozen Meals",
+      "short_name": "Frozen",
+      "description": "Browse frozen meal options",
+      "url": "/?category=frozen"
+    }
+  ]
+}
